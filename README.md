@@ -7,7 +7,7 @@
 Building scalable, high-performance web & cross-platform applications with **React.js**, **Next.js**, **TypeScript**, and **Node.js** · Bengaluru, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhash%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhash-kumar-95b35a140)
-[![Email](https://img.shields.io/badge/Email-raghababhash%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raghababhash@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raghababhash@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=abhashkmr&label=Profile%20Views&color=1f6feb&style=for-the-badge)
 
 </div>
@@ -33,7 +33,7 @@ Full-Stack Software Engineer (**4.5+ years** of experience, Frontend-Heavy) focu
       <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript%20(ES6%2B)-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux" />
       <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" alt="SCSS" />
@@ -98,9 +98,7 @@ Full-Stack Software Engineer (**4.5+ years** of experience, Frontend-Heavy) focu
 
 ---
 
-### GitHub Activity
+### Education & Core Strengths
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhashkmr&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Abhash's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhashkmr&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
+- **Master of Computer Applications (MCA)** — Banaras Hindu University (`2019 – 2022`, **CGPA: 9.21**)
+- **Core Strengths:** Performance Optimization · Scalable UI Architecture · System Design · Data Structures & Algorithms · AI-Assisted Engineering (`Claude CLI`, `Cursor`)
